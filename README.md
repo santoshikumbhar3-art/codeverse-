@@ -1,2 +1,2 @@
 # codeverse-
-A creative and advanced programming respository for learning and practice .
+A creative and advanced programming respository for learning and practice
